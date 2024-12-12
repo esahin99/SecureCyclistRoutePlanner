@@ -1,11 +1,16 @@
 version: '3.8'
 
-name: secure-cyclist-route-planner
+name: geographic-information-systems
 services:
   database:
     build:
       context: ./database
+      dockerfile: Dockerfile
     env_file: ./database/.env
+    healthcheck:
+      test: "pg_isready --dbname=geographic-information-systems --host=localhost --username=student && psql --dbname=geographic-information-systems --username=student --list"
+      timeout: 5s
+      retries: 20
     ports:
       - "5432:5432"
     volumes:
@@ -14,8 +19,10 @@ services:
   backend:
     build:
       context: ./backend
+      dockerfile: Dockerfile
     depends_on:
-      - database
+      database:
+        condition: service_healthy
     env_file: ./backend/.env
     ports:
       - "8000:8000"
@@ -25,8 +32,11 @@ services:
   frontend:
     build:
       context: ./frontend
+      dockerfile: Dockerfile
     ports:
       - "5173:5173"
     volumes:
       - ./frontend:/app
       - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
