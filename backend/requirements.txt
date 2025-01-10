@@ -3,3 +3,5 @@ psycopg2-binary
 shapely
 geopandas
 python-dotenv
+requests
+

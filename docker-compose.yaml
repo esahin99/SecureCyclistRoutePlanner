@@ -7,8 +7,13 @@ services:
     ports:
       - "5001:5000"
     environment:
+      - FLASK_APP=app.main:create_app
       - FLASK_ENV=development
       - DATABASE_URL=postgresql://postgres:postgres@db:5432/cyclist_routes
+      - GOOGLE_MAPS_API_KEY=${GOOGLE_MAPS_API_KEY}
+      - WEATHER_API_KEY=${WEATHER_API_KEY}
+    env_file:
+      - .env
     depends_on:
       - db
 
