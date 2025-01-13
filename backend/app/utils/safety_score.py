@@ -64,6 +64,8 @@ def compute_safety_score(origin, destination, weather_data, traffic_data):
         ))
         incidents = cur.fetchall()
 
+        road_types = {row["road_category"] for row in incidents if row["road_category"]} 
+        is_urban = "Urban" in road_types
         # Fetch involved party contributions
         party_contributions = get_party_contribution(origin, destination)
         party_contribution_dict = {row["incident_id"]: float(row["total_party_contribution"]) for row in party_contributions}
@@ -165,7 +167,9 @@ def compute_safety_score(origin, destination, weather_data, traffic_data):
             "darkness_penalty": round(normalized_darkness_penalty, 2),
             "weather_penalty": round(weather_penalty, 2),
             "traffic_penalty": round(traffic_penalty, 2),
-            "safety_score": round(safety_score, 2)
+            "safety_score": round(safety_score, 2),
+            "is_urban": is_urban,
+            "is_dark" : is_dark
         }
 
     except Exception as e:
