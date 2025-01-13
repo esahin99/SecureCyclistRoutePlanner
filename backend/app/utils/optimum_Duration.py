@@ -41,6 +41,6 @@ def calculate_optimum_score(safety_score, travel_time, is_urban, is_night):
     normalized_travel_time = 1 / max(travel_time, 1)
     
     # Calculate the optimum score
-    optimum_score = (w_s * safety_score) + (w_f * normalized_travel_time * 100)
+    optimum_score = (w_s * safety_score * 10) + (w_f * normalized_travel_time * 100)
     
     return round(optimum_score)
