@@ -1,0 +1,2479 @@
+incident_id,party_type
+1,Delivery van
+1,Passenger car
+3,Passenger car
+5,Other
+6,Passenger car
+7,Passenger car
+8,Bicycle
+9,Pedestrian
+10,Pedestrian
+11,Pedestrian
+14,Passenger car
+15,Passenger car
+16,Delivery van
+16,Passenger car
+17,Passenger car
+18,Passenger car
+20,Passenger car
+21,Delivery van
+21,Passenger car
+23,Passenger car
+24,Passenger car
+25,Passenger car
+26,Passenger car
+27,Passenger car
+28,Passenger car
+29,Delivery van
+30,Passenger car
+31,Passenger car
+34,Taxi
+35,Passenger car
+36,Passenger car
+40,Passenger car
+41,Delivery van
+45,Passenger car
+49,Delivery van
+49,Passenger car
+52,Bicycle
+55,Delivery van
+55,Passenger car
+57,Passenger car
+68,Passenger car
+69,Passenger car
+70,Passenger car
+71,Passenger car
+72,Delivery van
+73,Delivery van
+74,Passenger car
+76,Passenger car
+77,Passenger car
+79,Other
+80,Passenger car
+81,Passenger car
+83,Passenger car
+84,Passenger car
+85,Passenger car
+86,Passenger car
+87,Passenger car
+88,Passenger car
+90,Passenger car
+91,Passenger car
+92,Other
+93,Passenger car
+94,Truck
+95,Passenger car
+96,Passenger car
+97,Truck
+99,Passenger car
+100,Passenger car
+101,Passenger car
+101,Other
+103,Other
+104,Passenger car
+106,Other
+107,Passenger car
+107,Other
+108,Truck
+109,Delivery van
+109,Passenger car
+111,Delivery van
+111,Passenger car
+115,Other
+117,Delivery van
+117,Passenger car
+120,Delivery van
+120,Passenger car
+124,Delivery van
+124,Passenger car
+125,Delivery van
+125,Passenger car
+127,Delivery van
+127,Passenger car
+128,Delivery van
+128,Passenger car
+137,Bicycle
+140,Taxi
+142,Passenger car
+143,Delivery van
+148,Delivery van
+148,Other
+149,Pedestrian
+149,Other
+151,Other
+154,Other
+155,Passenger car
+155,Other
+156,Passenger car
+156,Other
+157,Passenger car
+158,Delivery van
+159,Pedestrian
+159,Other
+163,Delivery van
+163,Passenger car
+165,Passenger car
+166,Passenger car
+167,Passenger car
+168,Passenger car
+169,Passenger car
+170,Passenger car
+171,Passenger car
+172,Other
+173,Passenger car
+174,Passenger car
+175,Passenger car
+176,Bicycle
+177,Passenger car
+178,Passenger car
+178,Other
+179,Bicycle
+180,Passenger car
+181,Passenger car
+182,Passenger car
+183,Passenger car
+184,Passenger car
+185,Other
+186,Passenger car
+187,Passenger car
+188,Passenger car
+190,Passenger car
+191,Passenger car
+192,Passenger car
+193,Passenger car
+194,Passenger car
+195,Passenger car
+196,Passenger car
+197,Passenger car
+198,Passenger car
+199,Passenger car
+200,Passenger car
+201,Passenger car
+202,Passenger car
+203,Bicycle
+204,Delivery van
+205,Passenger car
+207,Passenger car
+208,Passenger car
+209,Delivery van
+210,Passenger car
+211,Passenger car
+212,Passenger car
+213,Passenger car
+214,Passenger car
+215,Passenger car
+216,Passenger car
+217,Passenger car
+218,Passenger car
+219,Passenger car
+220,Passenger car
+221,Passenger car
+222,Passenger car
+223,Other
+224,Passenger car
+225,Passenger car
+226,Passenger car
+227,Passenger car
+228,Passenger car
+229,Delivery van
+230,Passenger car
+231,Passenger car
+232,Passenger car
+233,Passenger car
+234,Passenger car
+235,Passenger car
+236,Passenger car
+237,Truck
+238,Passenger car
+239,Passenger car
+240,Motorcycle
+241,Passenger car
+242,Passenger car
+243,Delivery van
+244,Passenger car
+245,Passenger car
+246,Passenger car
+247,Passenger car
+248,Passenger car
+249,Passenger car
+250,Passenger car
+251,Passenger car
+252,Delivery van
+253,Taxi
+254,Bicycle
+255,Delivery van
+256,Passenger car
+257,Passenger car
+258,Other
+259,Passenger car
+260,Passenger car
+261,Passenger car
+262,Passenger car
+263,Passenger car
+264,Passenger car
+265,Passenger car
+266,Passenger car
+267,Passenger car
+268,Passenger car
+269,Passenger car
+270,Passenger car
+272,Passenger car
+273,Passenger car
+274,Passenger car
+275,Passenger car
+276,Passenger car
+277,Passenger car
+278,Passenger car
+279,Passenger car
+280,Passenger car
+281,Passenger car
+282,Bicycle
+283,Truck
+284,Truck
+285,Delivery van
+286,Passenger car
+287,Passenger car
+288,Passenger car
+289,Passenger car
+290,Passenger car
+291,Other
+292,Truck
+293,Pedestrian
+294,Passenger car
+295,Truck
+296,Passenger car
+298,Passenger car
+299,Passenger car
+300,Passenger car
+301,Pedestrian
+303,Bicycle
+303,Pedestrian
+303,Passenger car
+305,Delivery van
+306,Passenger car
+307,Passenger car
+308,Bicycle
+309,Passenger car
+310,Passenger car
+311,Passenger car
+314,Passenger car
+316,Pedestrian
+317,Passenger car
+318,Passenger car
+319,Passenger car
+322,Passenger car
+323,Passenger car
+324,Passenger car
+325,Passenger car
+326,Passenger car
+327,Passenger car
+328,Passenger car
+329,Passenger car
+330,Passenger car
+331,Passenger car
+332,Delivery van
+333,Delivery van
+334,Delivery van
+335,Passenger car
+336,Passenger car
+337,Passenger car
+338,Passenger car
+339,Bicycle
+340,Passenger car
+341,Passenger car
+342,Passenger car
+343,Taxi
+344,Passenger car
+345,Passenger car
+346,Passenger car
+347,Passenger car
+348,Passenger car
+349,Passenger car
+350,Passenger car
+351,Passenger car
+352,Passenger car
+353,Passenger car
+354,Other
+355,Other
+356,Delivery van
+357,Passenger car
+358,Passenger car
+359,Passenger car
+360,Passenger car
+361,Passenger car
+362,Passenger car
+363,Passenger car
+364,Passenger car
+365,Passenger car
+366,Passenger car
+367,Passenger car
+368,Passenger car
+369,Passenger car
+370,Passenger car
+370,Other
+371,Bicycle
+371,Pedestrian
+372,Passenger car
+374,Passenger car
+375,Passenger car
+376,Passenger car
+377,Passenger car
+378,Bicycle
+379,Passenger car
+380,Passenger car
+381,Pedestrian
+382,Passenger car
+383,Other
+384,Passenger car
+385,Passenger car
+386,Passenger car
+387,Pedestrian
+388,Passenger car
+389,Passenger car
+390,Passenger car
+391,Passenger car
+392,Passenger car
+393,Delivery van
+396,Passenger car
+397,Passenger car
+398,Passenger car
+399,Other
+400,Passenger car
+401,Other
+402,Passenger car
+403,Passenger car
+404,Passenger car
+405,Passenger car
+406,Passenger car
+407,Passenger car
+408,Passenger car
+409,Delivery van
+410,Delivery van
+411,Delivery van
+412,Truck
+412,Passenger car
+412,Other
+413,Passenger car
+414,Passenger car
+415,Other
+416,Delivery van
+417,Delivery van
+418,Bicycle
+419,Passenger car
+420,Passenger car
+421,Passenger car
+423,Passenger car
+424,Passenger car
+425,Passenger car
+426,Bicycle
+427,Pedestrian
+428,Passenger car
+429,Passenger car
+430,Passenger car
+431,Passenger car
+432,Truck
+433,Passenger car
+434,Passenger car
+435,Passenger car
+436,Passenger car
+437,Passenger car
+438,Other
+439,Bicycle
+440,Passenger car
+441,Passenger car
+442,Passenger car
+443,Passenger car
+444,Delivery van
+445,Passenger car
+446,Truck
+447,Passenger car
+448,Pedestrian
+449,Passenger car
+450,Passenger car
+451,Passenger car
+452,Delivery van
+453,Delivery van
+454,Passenger car
+455,Bicycle
+456,Other
+457,Pedestrian
+457,Passenger car
+458,Passenger car
+459,Passenger car
+460,Passenger car
+461,Passenger car
+462,Passenger car
+463,Passenger car
+464,Passenger car
+465,Passenger car
+466,Passenger car
+467,Passenger car
+468,Passenger car
+469,Passenger car
+471,Passenger car
+472,Passenger car
+473,Passenger car
+474,Passenger car
+475,Passenger car
+476,Passenger car
+477,Passenger car
+478,Passenger car
+479,Passenger car
+480,Passenger car
+481,Passenger car
+482,Other
+483,Passenger car
+484,Other
+485,Passenger car
+486,Passenger car
+487,Passenger car
+488,Passenger car
+489,Passenger car
+490,Passenger car
+491,Passenger car
+492,Passenger car
+493,Passenger car
+494,Passenger car
+495,Passenger car
+496,Passenger car
+497,Passenger car
+498,Passenger car
+499,Passenger car
+500,Passenger car
+501,Passenger car
+502,Passenger car
+503,Passenger car
+504,Passenger car
+505,Passenger car
+506,Passenger car
+507,Passenger car
+508,Taxi
+509,Passenger car
+510,Passenger car
+511,Passenger car
+512,Passenger car
+513,Passenger car
+514,Other
+515,Truck
+516,Other
+517,Passenger car
+518,Passenger car
+519,Passenger car
+520,Passenger car
+521,Passenger car
+522,Passenger car
+523,Passenger car
+524,Passenger car
+525,Bicycle
+526,Passenger car
+527,Delivery van
+528,Bus
+529,Bus
+530,Passenger car
+531,Pedestrian
+532,Passenger car
+533,Passenger car
+534,Passenger car
+535,Passenger car
+536,Passenger car
+537,Delivery van
+539,Passenger car
+540,Passenger car
+541,Passenger car
+542,Passenger car
+544,Truck
+545,Passenger car
+546,Passenger car
+547,Passenger car
+548,Passenger car
+549,Passenger car
+550,Passenger car
+551,Passenger car
+552,Passenger car
+553,Passenger car
+554,Passenger car
+555,Passenger car
+556,Passenger car
+557,Passenger car
+558,Passenger car
+559,Bus
+560,Passenger car
+561,Passenger car
+562,Passenger car
+563,Passenger car
+564,Bicycle
+566,Passenger car
+567,Bicycle
+568,Other
+569,Passenger car
+570,Passenger car
+571,Pedestrian
+572,Passenger car
+573,Passenger car
+574,Passenger car
+575,Passenger car
+576,Passenger car
+577,Passenger car
+578,Passenger car
+579,Passenger car
+580,Passenger car
+581,Passenger car
+582,Passenger car
+583,Passenger car
+584,Passenger car
+585,Passenger car
+586,Other
+587,Passenger car
+588,Passenger car
+589,Passenger car
+590,Passenger car
+591,Passenger car
+592,Passenger car
+593,Passenger car
+594,Passenger car
+595,Passenger car
+596,Passenger car
+597,Other
+598,Passenger car
+599,Passenger car
+600,Passenger car
+601,Passenger car
+602,Pedestrian
+603,Passenger car
+604,Passenger car
+605,Other
+606,Passenger car
+607,Passenger car
+608,Delivery van
+609,Delivery van
+610,Passenger car
+611,Passenger car
+612,Delivery van
+613,Passenger car
+614,Passenger car
+615,Delivery van
+616,Passenger car
+617,Truck
+618,Passenger car
+619,Passenger car
+620,Delivery van
+621,Passenger car
+622,Passenger car
+623,Bicycle
+624,Bicycle
+625,Passenger car
+626,Passenger car
+627,Passenger car
+628,Passenger car
+630,Passenger car
+631,Passenger car
+632,Passenger car
+633,Passenger car
+634,Passenger car
+635,Passenger car
+636,Delivery van
+637,Passenger car
+638,Bicycle
+639,Passenger car
+640,Passenger car
+641,Passenger car
+642,Passenger car
+643,Other
+645,Delivery van
+648,Bicycle
+649,Delivery van
+650,Passenger car
+651,Truck
+651,Passenger car
+652,Passenger car
+653,Passenger car
+654,Passenger car
+655,Passenger car
+656,Passenger car
+657,Passenger car
+658,Passenger car
+659,Passenger car
+660,Other
+661,Passenger car
+662,Passenger car
+663,Passenger car
+664,Other
+667,Passenger car
+668,Delivery van
+669,Delivery van
+670,Delivery van
+671,Passenger car
+672,Passenger car
+673,Passenger car
+674,Passenger car
+675,Passenger car
+676,Passenger car
+677,Passenger car
+678,Passenger car
+679,Passenger car
+680,Passenger car
+681,Passenger car
+682,Passenger car
+683,Passenger car
+684,Passenger car
+685,Delivery van
+686,Passenger car
+687,Passenger car
+688,Delivery van
+689,Bicycle
+690,Passenger car
+691,Passenger car
+692,Passenger car
+693,Bicycle
+694,Delivery van
+695,Passenger car
+696,Taxi
+697,Passenger car
+698,Passenger car
+699,Passenger car
+700,Taxi
+701,Taxi
+702,Passenger car
+703,Passenger car
+704,Passenger car
+705,Passenger car
+706,Passenger car
+707,Passenger car
+708,Passenger car
+709,Passenger car
+710,Passenger car
+711,Delivery van
+712,Passenger car
+713,Passenger car
+714,Passenger car
+715,Passenger car
+716,Passenger car
+717,Passenger car
+718,Passenger car
+719,Bicycle
+720,Passenger car
+721,Passenger car
+722,Passenger car
+723,Passenger car
+724,Passenger car
+725,Other
+726,Passenger car
+729,Passenger car
+730,Passenger car
+731,Delivery van
+732,Pedestrian
+733,Passenger car
+734,Bicycle
+735,Bicycle
+737,Passenger car
+738,Passenger car
+739,Passenger car
+740,Passenger car
+741,Passenger car
+750,Passenger car
+751,Passenger car
+752,Passenger car
+753,Passenger car
+754,Passenger car
+755,Passenger car
+756,Delivery van
+756,Passenger car
+759,Passenger car
+760,Passenger car
+762,Other
+763,Passenger car
+765,Passenger car
+765,Other
+766,Passenger car
+767,Passenger car
+768,Passenger car
+769,Passenger car
+770,Passenger car
+771,Passenger car
+772,Passenger car
+775,Passenger car
+776,Passenger car
+777,Passenger car
+778,Passenger car
+779,Delivery van
+780,Passenger car
+781,Passenger car
+782,Passenger car
+784,Passenger car
+787,Bicycle
+787,Pedestrian
+788,Passenger car
+789,Passenger car
+790,Passenger car
+791,Passenger car
+792,Passenger car
+793,Passenger car
+794,Passenger car
+795,Passenger car
+796,Passenger car
+797,Passenger car
+800,Passenger car
+801,Bicycle
+802,Bicycle
+803,Bicycle
+804,Bicycle
+805,Bicycle
+806,Passenger car
+807,Passenger car
+808,Passenger car
+809,Passenger car
+810,Passenger car
+811,Passenger car
+816,Taxi
+817,Other
+818,Delivery van
+819,Other
+820,Other
+821,Bicycle
+825,Passenger car
+828,Passenger car
+829,Bicycle
+830,Bicycle
+831,Bicycle
+832,Passenger car
+833,Passenger car
+834,Passenger car
+835,Passenger car
+836,Passenger car
+837,Truck
+838,Passenger car
+839,Bicycle
+840,Passenger car
+841,Passenger car
+842,Passenger car
+843,Passenger car
+847,Other
+848,Other
+850,Other
+851,Delivery van
+851,Passenger car
+852,Passenger car
+854,Delivery van
+854,Passenger car
+857,Taxi
+858,Passenger car
+859,Other
+860,Other
+862,Passenger car
+868,Passenger car
+871,Delivery van
+871,Passenger car
+872,Other
+876,Delivery van
+876,Passenger car
+877,Truck
+879,Passenger car
+881,Passenger car
+882,Truck
+882,Motorcycle
+882,Passenger car
+883,Passenger car
+884,Passenger car
+885,Passenger car
+886,Passenger car
+887,Truck
+888,Bicycle
+889,Passenger car
+890,Bus
+891,Delivery van
+892,Delivery van
+893,Delivery van
+894,Delivery van
+895,Bicycle
+896,Pedestrian
+897,Passenger car
+898,Bicycle
+899,Delivery van
+899,Passenger car
+900,Taxi
+901,Passenger car
+902,Passenger car
+903,Passenger car
+904,Passenger car
+905,Passenger car
+906,Passenger car
+906,Other
+907,Passenger car
+908,Passenger car
+909,Passenger car
+910,Passenger car
+911,Passenger car
+912,Passenger car
+913,Passenger car
+914,Taxi
+915,Pedestrian
+916,Passenger car
+917,Passenger car
+918,Delivery van
+919,Pedestrian
+920,Passenger car
+921,Passenger car
+922,Passenger car
+923,Passenger car
+924,Passenger car
+926,Other
+931,Other
+932,Passenger car
+933,Delivery van
+934,Truck
+936,Passenger car
+937,Delivery van
+939,Passenger car
+942,Passenger car
+944,Passenger car
+947,Other
+950,Delivery van
+950,Other
+952,Other
+953,Passenger car
+953,Other
+954,Delivery van
+954,Passenger car
+955,Delivery van
+955,Passenger car
+956,Delivery van
+957,Taxi
+958,Truck
+960,Truck
+962,Delivery van
+962,Passenger car
+963,Bicycle
+966,Passenger car
+967,Passenger car
+968,Passenger car
+969,Delivery van
+970,Passenger car
+971,Taxi
+972,Passenger car
+973,Pedestrian
+974,Pedestrian
+975,Passenger car
+976,Bicycle
+977,Truck
+977,Passenger car
+978,Passenger car
+979,Delivery van
+982,Passenger car
+985,Bicycle
+986,Passenger car
+987,Passenger car
+989,Passenger car
+990,Passenger car
+991,Passenger car
+992,Passenger car
+993,Passenger car
+994,Pedestrian
+995,Passenger car
+996,Pedestrian
+997,Bicycle
+999,Passenger car
+1000,Passenger car
+1001,Passenger car
+1002,Pedestrian
+1003,Passenger car
+1005,Passenger car
+1007,Passenger car
+1011,Passenger car
+1012,Passenger car
+1013,Other
+1014,Other
+1015,Other
+1016,Other
+1017,Bicycle
+1017,Pedestrian
+1018,Passenger car
+1019,Other
+1020,Passenger car
+1021,Other
+1022,Passenger car
+1023,Passenger car
+1024,Passenger car
+1025,Delivery van
+1026,Delivery van
+1027,Passenger car
+1028,Passenger car
+1029,Other
+1030,Passenger car
+1038,Delivery van
+1039,Bicycle
+1040,Passenger car
+1041,Passenger car
+1042,Passenger car
+1043,Bicycle
+1044,Passenger car
+1045,Motorcycle
+1046,Passenger car
+1047,Pedestrian
+1048,Passenger car
+1049,Pedestrian
+1050,Passenger car
+1052,Bicycle
+1053,Bicycle
+1054,Bicycle
+1055,Bicycle
+1056,Bicycle
+1057,Bicycle
+1060,Passenger car
+1061,Bicycle
+1063,Truck
+1065,Passenger car
+1066,Passenger car
+1067,Passenger car
+1068,Passenger car
+1069,Truck
+1070,Passenger car
+1071,Passenger car
+1072,Bicycle
+1073,Passenger car
+1074,Passenger car
+1075,Passenger car
+1076,Passenger car
+1077,Delivery van
+1078,Passenger car
+1079,Passenger car
+1080,Passenger car
+1081,Passenger car
+1082,Passenger car
+1083,Passenger car
+1084,Delivery van
+1085,Passenger car
+1086,Passenger car
+1087,Passenger car
+1088,Bicycle
+1089,Delivery van
+1090,Passenger car
+1090,Other
+1091,Passenger car
+1092,Passenger car
+1093,Delivery van
+1095,Delivery van
+1096,Bicycle
+1097,Bicycle
+1098,Passenger car
+1099,Bicycle
+1100,Passenger car
+1101,Pedestrian
+1102,Passenger car
+1103,Bicycle
+1103,Pedestrian
+1104,Passenger car
+1105,Passenger car
+1106,Passenger car
+1107,Passenger car
+1108,Delivery van
+1109,Passenger car
+1110,Passenger car
+1111,Passenger car
+1112,Passenger car
+1113,Passenger car
+1114,Passenger car
+1115,Bicycle
+1116,Passenger car
+1117,Passenger car
+1120,Other
+1121,Bus
+1123,Other
+1124,Delivery van
+1125,Passenger car
+1127,Passenger car
+1128,Passenger car
+1129,Passenger car
+1130,Passenger car
+1132,Passenger car
+1133,Passenger car
+1134,Passenger car
+1135,Bicycle
+1136,Passenger car
+1137,Passenger car
+1138,Passenger car
+1139,Passenger car
+1140,Passenger car
+1141,Delivery van
+1142,Passenger car
+1143,Passenger car
+1144,Passenger car
+1145,Passenger car
+1146,Passenger car
+1147,Delivery van
+1148,Passenger car
+1149,Bicycle
+1153,Passenger car
+1154,Passenger car
+1155,Passenger car
+1156,Passenger car
+1157,Passenger car
+1159,Passenger car
+1160,Passenger car
+1161,Passenger car
+1162,Passenger car
+1163,Passenger car
+1164,Passenger car
+1165,Delivery van
+1166,Passenger car
+1167,Passenger car
+1168,Passenger car
+1169,Delivery van
+1170,Passenger car
+1171,Passenger car
+1172,Passenger car
+1173,Passenger car
+1177,Motorcycle
+1178,Passenger car
+1179,Truck
+1180,Passenger car
+1181,Passenger car
+1182,Passenger car
+1184,Passenger car
+1185,Passenger car
+1186,Passenger car
+1187,Passenger car
+1188,Passenger car
+1189,Passenger car
+1190,Passenger car
+1191,Passenger car
+1192,Passenger car
+1193,Passenger car
+1194,Passenger car
+1195,Passenger car
+1196,Passenger car
+1197,Passenger car
+1198,Passenger car
+1199,Passenger car
+1200,Passenger car
+1201,Delivery van
+1202,Passenger car
+1203,Delivery van
+1204,Passenger car
+1205,Passenger car
+1206,Passenger car
+1207,Pedestrian
+1209,Passenger car
+1210,Delivery van
+1211,Passenger car
+1212,Passenger car
+1213,Pedestrian
+1214,Passenger car
+1215,Passenger car
+1216,Passenger car
+1217,Passenger car
+1218,Passenger car
+1219,Passenger car
+1220,Passenger car
+1223,Delivery van
+1224,Delivery van
+1224,Other
+1229,Delivery van
+1229,Passenger car
+1230,Other
+1231,Other
+1233,Delivery van
+1233,Passenger car
+1234,Delivery van
+1234,Passenger car
+1235,Passenger car
+1245,Other
+1251,Other
+1252,Other
+1260,Other
+1261,Delivery van
+1263,Bicycle
+1264,Bicycle
+1265,Bicycle
+1266,Bicycle
+1267,Bicycle
+1268,Bicycle
+1270,Delivery van
+1270,Passenger car
+1274,Delivery van
+1274,Passenger car
+1275,Delivery van
+1277,Truck
+1278,Passenger car
+1285,Delivery van
+1287,Other
+1288,Bicycle
+1290,Motorcycle
+1301,Delivery van
+1301,Passenger car
+1306,Pedestrian
+1307,Passenger car
+1308,Truck
+1309,Delivery van
+1309,Passenger car
+1310,Other
+1311,Passenger car
+1312,Passenger car
+1313,Delivery van
+1313,Passenger car
+1314,Passenger car
+1315,Passenger car
+1316,Passenger car
+1317,Passenger car
+1318,Passenger car
+1319,Delivery van
+1320,Passenger car
+1321,Passenger car
+1323,Passenger car
+1325,Bicycle
+1329,Delivery van
+1330,Passenger car
+1333,Passenger car
+1334,Passenger car
+1335,Passenger car
+1336,Passenger car
+1337,Passenger car
+1338,Passenger car
+1339,Passenger car
+1340,Passenger car
+1341,Passenger car
+1342,Delivery van
+1343,Delivery van
+1344,Other
+1345,Delivery van
+1345,Passenger car
+1347,Passenger car
+1348,Passenger car
+1349,Bus
+1353,Passenger car
+1354,Passenger car
+1355,Bicycle
+1355,Pedestrian
+1355,Truck
+1356,Bicycle
+1360,Passenger car
+1363,Truck
+1364,Other
+1365,Passenger car
+1366,Passenger car
+1367,Passenger car
+1368,Delivery van
+1369,Passenger car
+1370,Passenger car
+1371,Passenger car
+1372,Passenger car
+1373,Passenger car
+1374,Passenger car
+1384,Passenger car
+1385,Pedestrian
+1385,Passenger car
+1387,Bicycle
+1388,Delivery van
+1389,Passenger car
+1390,Passenger car
+1391,Pedestrian
+1392,Pedestrian
+1392,Passenger car
+1396,Passenger car
+1397,Passenger car
+1398,Bicycle
+1404,Bicycle
+1405,Passenger car
+1407,Bicycle
+1408,Passenger car
+1413,Passenger car
+1416,Passenger car
+1417,Bicycle
+1418,Other
+1419,Passenger car
+1420,Passenger car
+1421,Truck
+1422,Truck
+1423,Passenger car
+1424,Passenger car
+1425,Passenger car
+1425,Other
+1426,Pedestrian
+1438,Passenger car
+1439,Passenger car
+1457,Motorcycle
+1458,Bicycle
+1460,Bicycle
+1461,Passenger car
+1461,Other
+1463,Passenger car
+1468,Passenger car
+1474,Passenger car
+1476,Passenger car
+1477,Passenger car
+1478,Passenger car
+1479,Passenger car
+1480,Passenger car
+1483,Passenger car
+1484,Passenger car
+1485,Passenger car
+1490,Passenger car
+1491,Passenger car
+1492,Passenger car
+1493,Passenger car
+1494,Passenger car
+1496,Passenger car
+1498,Delivery van
+1500,Passenger car
+1501,Passenger car
+1502,Passenger car
+1503,Passenger car
+1504,Passenger car
+1509,Passenger car
+1512,Passenger car
+1512,Other
+1513,Delivery van
+1514,Passenger car
+1515,Passenger car
+1516,Passenger car
+1517,Passenger car
+1518,Passenger car
+1519,Passenger car
+1528,Passenger car
+1529,Passenger car
+1530,Passenger car
+1531,Passenger car
+1532,Passenger car
+1533,Passenger car
+1534,Passenger car
+1535,Passenger car
+1536,Passenger car
+1537,Passenger car
+1538,Passenger car
+1539,Passenger car
+1540,Pedestrian
+1542,Bicycle
+1543,Passenger car
+1544,Other
+1545,Other
+1546,Bicycle
+1547,Passenger car
+1548,Bicycle
+1549,Passenger car
+1551,Bicycle
+1552,Passenger car
+1553,Passenger car
+1554,Bicycle
+1555,Passenger car
+1556,Passenger car
+1557,Truck
+1558,Passenger car
+1559,Delivery van
+1560,Passenger car
+1561,Delivery van
+1562,Passenger car
+1563,Passenger car
+1564,Passenger car
+1565,Passenger car
+1566,Passenger car
+1567,Passenger car
+1568,Passenger car
+1569,Passenger car
+1570,Passenger car
+1571,Pedestrian
+1572,Passenger car
+1573,Passenger car
+1574,Passenger car
+1576,Passenger car
+1577,Passenger car
+1578,Passenger car
+1579,Passenger car
+1580,Passenger car
+1581,Passenger car
+1582,Pedestrian
+1583,Delivery van
+1583,Truck
+1583,Passenger car
+1584,Passenger car
+1585,Delivery van
+1586,Passenger car
+1587,Passenger car
+1588,Bicycle
+1590,Pedestrian
+1591,Bicycle
+1592,Bicycle
+1592,Other
+1593,Pedestrian
+1594,Passenger car
+1595,Passenger car
+1596,Passenger car
+1597,Passenger car
+1598,Passenger car
+1599,Passenger car
+1600,Passenger car
+1601,Passenger car
+1602,Passenger car
+1603,Passenger car
+1604,Passenger car
+1605,Passenger car
+1606,Passenger car
+1607,Passenger car
+1608,Passenger car
+1609,Delivery van
+1610,Bicycle
+1611,Bicycle
+1612,Passenger car
+1613,Passenger car
+1614,Pedestrian
+1615,Bicycle
+1616,Bicycle
+1617,Truck
+1618,Passenger car
+1620,Passenger car
+1621,Passenger car
+1622,Passenger car
+1623,Passenger car
+1624,Truck
+1626,Passenger car
+1628,Passenger car
+1629,Passenger car
+1630,Passenger car
+1631,Passenger car
+1632,Passenger car
+1633,Passenger car
+1634,Passenger car
+1635,Passenger car
+1636,Passenger car
+1637,Passenger car
+1638,Passenger car
+1639,Passenger car
+1640,Other
+1641,Delivery van
+1642,Delivery van
+1643,Delivery van
+1645,Passenger car
+1646,Bicycle
+1647,Passenger car
+1648,Passenger car
+1649,Passenger car
+1650,Bicycle
+1651,Passenger car
+1652,Passenger car
+1654,Pedestrian
+1655,Bicycle
+1656,Truck
+1657,Delivery van
+1658,Passenger car
+1659,Truck
+1660,Passenger car
+1661,Passenger car
+1662,Passenger car
+1663,Bus
+1664,Passenger car
+1665,Truck
+1666,Passenger car
+1667,Passenger car
+1668,Passenger car
+1669,Passenger car
+1671,Pedestrian
+1671,Other
+1674,Other
+1675,Delivery van
+1676,Passenger car
+1677,Passenger car
+1679,Passenger car
+1680,Delivery van
+1681,Bicycle
+1682,Bicycle
+1683,Passenger car
+1684,Passenger car
+1685,Passenger car
+1686,Delivery van
+1687,Passenger car
+1688,Pedestrian
+1689,Passenger car
+1690,Passenger car
+1691,Delivery van
+1691,Truck
+1692,Truck
+1692,Passenger car
+1693,Bicycle
+1694,Delivery van
+1695,Delivery van
+1696,Passenger car
+1697,Other
+1698,Passenger car
+1699,Passenger car
+1700,Passenger car
+1701,Pedestrian
+1702,Passenger car
+1703,Bicycle
+1704,Truck
+1705,Passenger car
+1706,Passenger car
+1707,Passenger car
+1709,Passenger car
+1710,Passenger car
+1711,Passenger car
+1712,Other
+1713,Bicycle
+1714,Delivery van
+1716,Passenger car
+1717,Passenger car
+1718,Passenger car
+1719,Other
+1720,Delivery van
+1721,Passenger car
+1722,Passenger car
+1723,Delivery van
+1724,Passenger car
+1725,Passenger car
+1726,Pedestrian
+1727,Bicycle
+1728,Passenger car
+1729,Other
+1730,Delivery van
+1731,Passenger car
+1732,Passenger car
+1733,Passenger car
+1735,Passenger car
+1736,Truck
+1737,Passenger car
+1738,Passenger car
+1739,Passenger car
+1740,Passenger car
+1741,Passenger car
+1742,Pedestrian
+1743,Bicycle
+1744,Passenger car
+1745,Passenger car
+1746,Delivery van
+1747,Passenger car
+1748,Passenger car
+1749,Passenger car
+1750,Passenger car
+1751,Delivery van
+1752,Pedestrian
+1753,Passenger car
+1754,Passenger car
+1755,Other
+1756,Other
+1757,Bicycle
+1758,Passenger car
+1759,Passenger car
+1760,Truck
+1761,Delivery van
+1761,Truck
+1762,Truck
+1763,Passenger car
+1764,Bicycle
+1765,Passenger car
+1766,Passenger car
+1767,Passenger car
+1768,Other
+1769,Taxi
+1770,Pedestrian
+1771,Pedestrian
+1772,Bicycle
+1773,Pedestrian
+1774,Pedestrian
+1774,Taxi
+1775,Pedestrian
+1776,Passenger car
+1777,Bicycle
+1778,Passenger car
+1779,Passenger car
+1780,Passenger car
+1781,Passenger car
+1811,Passenger car
+1812,Other
+1813,Truck
+1815,Pedestrian
+1816,Truck
+1817,Bicycle
+1818,Delivery van
+1819,Bicycle
+1820,Pedestrian
+1822,Passenger car
+1823,Passenger car
+1824,Passenger car
+1825,Delivery van
+1826,Delivery van
+1827,Passenger car
+1828,Bicycle
+1829,Passenger car
+1830,Passenger car
+1831,Bicycle
+1852,Passenger car
+1853,Passenger car
+1854,Other
+1855,Passenger car
+1856,Other
+1857,Delivery van
+1859,Passenger car
+1860,Passenger car
+1861,Passenger car
+1862,Pedestrian
+1863,Passenger car
+1864,Bicycle
+1865,Bicycle
+1866,Bicycle
+1867,Bicycle
+1868,Bicycle
+1869,Bicycle
+1870,Bicycle
+1871,Bicycle
+1872,Bicycle
+1873,Bicycle
+1874,Bicycle
+1879,Passenger car
+1880,Pedestrian
+1881,Passenger car
+1882,Passenger car
+1883,Truck
+1885,Bicycle
+1886,Passenger car
+1892,Bicycle
+1893,Passenger car
+1894,Passenger car
+1899,Passenger car
+1900,Other
+1902,Bicycle
+1905,Passenger car
+1912,Bicycle
+1915,Pedestrian
+1916,Pedestrian
+1917,Bicycle
+1919,Bus
+1919,Bicycle
+1919,Delivery van
+1919,Truck
+1919,Passenger car
+1919,Taxi
+1920,Passenger car
+1921,Passenger car
+1922,Passenger car
+1923,Passenger car
+1924,Delivery van
+1925,Passenger car
+1976,Passenger car
+1977,Passenger car
+1979,Delivery van
+1980,Passenger car
+1981,Passenger car
+1982,Passenger car
+1983,Passenger car
+1984,Passenger car
+1985,Passenger car
+1986,Bicycle
+1987,Passenger car
+1988,Truck
+1989,Delivery van
+1990,Truck
+1991,Bicycle
+1992,Passenger car
+1993,Passenger car
+1994,Passenger car
+1995,Passenger car
+1996,Passenger car
+1997,Pedestrian
+1998,Pedestrian
+1999,Pedestrian
+2002,Bicycle
+2003,Passenger car
+2004,Delivery van
+2005,Passenger car
+2007,Passenger car
+2008,Bicycle
+2009,Other
+2010,Passenger car
+2011,Passenger car
+2012,Pedestrian
+2013,Delivery van
+2014,Other
+2015,Delivery van
+2016,Delivery van
+2017,Passenger car
+2018,Delivery van
+2019,Passenger car
+2020,Delivery van
+2021,Pedestrian
+2022,Pedestrian
+2023,Passenger car
+2023,Other
+2024,Passenger car
+2025,Delivery van
+2026,Passenger car
+2027,Delivery van
+2028,Bicycle
+2029,Passenger car
+2031,Passenger car
+2032,Bicycle
+2033,Bicycle
+2034,Other
+2036,Truck
+2037,Passenger car
+2038,Passenger car
+2039,Pedestrian
+2040,Bicycle
+2041,Truck
+2042,Passenger car
+2045,Passenger car
+2046,Passenger car
+2047,Passenger car
+2048,Passenger car
+2049,Passenger car
+2050,Other
+2051,Bicycle
+2052,Pedestrian
+2053,Bicycle
+2054,Bicycle
+2055,Delivery van
+2056,Delivery van
+2057,Passenger car
+2059,Passenger car
+2060,Truck
+2060,Passenger car
+2061,Passenger car
+2062,Delivery van
+2063,Passenger car
+2064,Pedestrian
+2065,Passenger car
+2066,Delivery van
+2067,Bicycle
+2068,Pedestrian
+2070,Passenger car
+2071,Bicycle
+2071,Pedestrian
+2072,Passenger car
+2073,Passenger car
+2074,Delivery van
+2075,Truck
+2076,Taxi
+2124,Passenger car
+2125,Passenger car
+2126,Bicycle
+2127,Passenger car
+2128,Passenger car
+2130,Delivery van
+2130,Passenger car
+2136,Delivery van
+2137,Passenger car
+2138,Other
+2140,Passenger car
+2141,Other
+2142,Passenger car
+2143,Pedestrian
+2144,Passenger car
+2145,Bicycle
+2146,Other
+2147,Other
+2148,Passenger car
+2149,Passenger car
+2150,Passenger car
+2151,Passenger car
+2152,Passenger car
+2153,Passenger car
+2154,Passenger car
+2155,Delivery van
+2157,Passenger car
+2158,Truck
+2160,Bicycle
+2160,Passenger car
+2161,Delivery van
+2162,Passenger car
+2163,Other
+2164,Other
+2165,Bicycle
+2166,Pedestrian
+2167,Passenger car
+2168,Passenger car
+2169,Passenger car
+2170,Passenger car
+2171,Pedestrian
+2172,Pedestrian
+2174,Pedestrian
+2175,Passenger car
+2176,Passenger car
+2177,Bicycle
+2178,Bicycle
+2179,Passenger car
+2180,Pedestrian
+2181,Passenger car
+2182,Delivery van
+2183,Bicycle
+2184,Delivery van
+2185,Passenger car
+2186,Passenger car
+2187,Other
+2188,Passenger car
+2189,Passenger car
+2193,Passenger car
+2194,Passenger car
+2201,Bicycle
+2202,Bicycle
+2203,Bicycle
+2204,Bicycle
+2205,Passenger car
+2206,Other
+2207,Passenger car
+2208,Passenger car
+2209,Passenger car
+2211,Passenger car
+2212,Passenger car
+2213,Passenger car
+2214,Passenger car
+2215,Delivery van
+2216,Passenger car
+2217,Passenger car
+2218,Delivery van
+2219,Pedestrian
+2219,Other
+2223,Passenger car
+2224,Passenger car
+2225,Delivery van
+2226,Motorcycle
+2227,Delivery van
+2228,Delivery van
+2229,Passenger car
+2230,Delivery van
+2231,Delivery van
+2232,Passenger car
+2233,Delivery van
+2234,Passenger car
+2235,Other
+2237,Other
+2238,Passenger car
+2239,Passenger car
+2240,Delivery van
+2241,Passenger car
+2242,Passenger car
+2243,Taxi
+2244,Passenger car
+2248,Passenger car
+2249,Passenger car
+2256,Bicycle
+2257,Bicycle
+2258,Bicycle
+2259,Bicycle
+2260,Passenger car
+2261,Passenger car
+2262,Other
+2263,Passenger car
+2264,Delivery van
+2265,Bus
+2266,Other
+2267,Passenger car
+2268,Passenger car
+2269,Passenger car
+2270,Passenger car
+2271,Passenger car
+2272,Passenger car
+2273,Pedestrian
+2274,Bicycle
+2275,Bicycle
+2276,Delivery van
+2277,Pedestrian
+2278,Bicycle
+2279,Bicycle
+2280,Pedestrian
+2282,Passenger car
+2283,Delivery van
+2284,Passenger car
+2285,Passenger car
+2286,Passenger car
+2287,Other
+2288,Passenger car
+2289,Pedestrian
+2290,Bicycle
+2291,Bicycle
+2292,Passenger car
+2293,Bicycle
+2294,Passenger car
+2296,Passenger car
+2297,Pedestrian
+2298,Delivery van
+2298,Passenger car
+2299,Passenger car
+2300,Bicycle
+2301,Bicycle
+2301,Passenger car
+2302,Truck
+2303,Pedestrian
+2304,Passenger car
+2305,Pedestrian
+2306,Passenger car
+2307,Passenger car
+2308,Bicycle
+2309,Passenger car
+2310,Passenger car
+2311,Passenger car
+2312,Passenger car
+2313,Passenger car
+2314,Passenger car
+2315,Passenger car
+2316,Passenger car
+2317,Passenger car
+2318,Passenger car
+2319,Bicycle
+2321,Truck
+2322,Passenger car
+2323,Passenger car
+2324,Bus
+2324,Truck
+2325,Passenger car
+2326,Passenger car
+2327,Passenger car
+2328,Passenger car
+2329,Passenger car
+2330,Passenger car
+2331,Bicycle
+2332,Pedestrian
+2333,Passenger car
+2334,Passenger car
+2335,Passenger car
+2336,Bicycle
+2337,Truck
+2338,Truck
+2338,Passenger car
+2339,Passenger car
+2340,Delivery van
+2342,Passenger car
+2343,Passenger car
+2344,Pedestrian
+2349,Passenger car
+2351,Passenger car
+2351,Other
+2352,Pedestrian
+2353,Passenger car
+2354,Other
+2355,Bicycle
+2356,Passenger car
+2357,Bicycle
+2358,Bicycle
+2359,Passenger car
+2360,Passenger car
+2361,Passenger car
+2362,Pedestrian
+2365,Bicycle
+2366,Pedestrian
+2367,Pedestrian
+2369,Passenger car
+2370,Bicycle
+2371,Truck
+2372,Passenger car
+2374,Bicycle
+2375,Passenger car
+2376,Passenger car
+2378,Pedestrian
+2379,Bicycle
+2381,Bicycle
+2382,Bicycle
+2393,Passenger car
+2394,Passenger car
+2395,Pedestrian
+2396,Motorcycle
+2397,Truck
+2398,Other
+2399,Bicycle
+2400,Bicycle
+2401,Passenger car
+2402,Passenger car
+2403,Pedestrian
+2404,Delivery van
+2405,Passenger car
+2406,Bicycle
+2409,Bicycle
+2410,Pedestrian
+2411,Bicycle
+2412,Bicycle
+2414,Passenger car
+2415,Passenger car
+2421,Pedestrian
+2422,Bicycle
+2423,Passenger car
+2424,Bicycle
+2425,Bicycle
+2426,Bicycle
+2427,Passenger car
+2428,Passenger car
+2429,Bicycle
+2430,Passenger car
+2431,Truck
+2432,Passenger car
+2433,Pedestrian
+2434,Pedestrian
+2435,Passenger car
+2436,Bicycle
+2437,Bicycle
+2438,Bicycle
+2439,Bicycle
+2440,Passenger car
+2441,Passenger car
+2442,Bicycle
+2444,Bicycle
+2445,Other
+2446,Bicycle
+2447,Bicycle
+2448,Passenger car
+2449,Bicycle
+2450,Passenger car
+2452,Bicycle
+2453,Passenger car
+2454,Pedestrian
+2455,Bicycle
+2456,Bicycle
+2458,Bus
+2459,Passenger car
+2460,Delivery van
+2460,Passenger car
+2461,Passenger car
+2463,Motorcycle
+2464,Passenger car
+2465,Passenger car
+2466,Pedestrian
+2467,Passenger car
+2469,Passenger car
+2471,Passenger car
+2472,Passenger car
+2473,Passenger car
+2474,Passenger car
+2475,Passenger car
+2478,Delivery van
+2479,Bicycle
+2480,Bicycle
+2481,Passenger car
+2482,Passenger car
+2483,Bicycle
+2484,Passenger car
+2486,Passenger car
+2487,Passenger car
+2488,Bicycle
+2489,Passenger car
+2491,Truck
+2492,Bicycle
+2493,Passenger car
+2495,Other
+2496,Passenger car
+2497,Passenger car
+2498,Pedestrian
+2499,Passenger car
+2500,Passenger car
+2501,Passenger car
+2502,Passenger car
+2503,Bicycle
+2504,Bicycle
+2505,Passenger car
+2506,Bicycle
+2508,Pedestrian
+2509,Passenger car
+2510,Passenger car
+2511,Passenger car
+2512,Truck
+2513,Passenger car
+2514,Delivery van
+2515,Passenger car
+2516,Passenger car
+2517,Passenger car
+2518,Passenger car
+2519,Bicycle
+2520,Passenger car
+2521,Truck
+2522,Bicycle
+2523,Passenger car
+2524,Bus
+2525,Passenger car
+2526,Passenger car
+2527,Passenger car
+2528,Passenger car
+2529,Passenger car
+2530,Passenger car
+2531,Passenger car
+2532,Passenger car
+2534,Passenger car
+2535,Delivery van
+2535,Passenger car
+2536,Other
+2537,Passenger car
+2538,Pedestrian
+2539,Passenger car
+2541,Passenger car
+2542,Bicycle
+2543,Bicycle
+2544,Passenger car
+2545,Pedestrian
+2546,Delivery van
+2547,Passenger car
+2548,Passenger car
+2549,Passenger car
+2551,Pedestrian
+2552,Bicycle
+2553,Bicycle
+2554,Other
+2555,Passenger car
+2556,Passenger car
+2557,Passenger car
+2558,Passenger car
+2559,Pedestrian
+2560,Other
+2561,Pedestrian
+2562,Pedestrian
+2563,Pedestrian
+2564,Passenger car
+2565,Delivery van
+2566,Pedestrian
+2567,Delivery van
+2568,Passenger car
+2569,Passenger car
+2570,Passenger car
+2571,Passenger car
+2572,Passenger car
+2573,Passenger car
+2574,Passenger car
+2575,Delivery van
+2576,Bicycle
+2577,Delivery van
+2578,Passenger car
+2579,Passenger car
+2580,Passenger car
+2581,Passenger car
+2582,Passenger car
+2583,Passenger car
+2584,Passenger car
+2585,Bicycle
+2586,Passenger car
+2588,Truck
+2589,Passenger car
+2590,Passenger car
+2591,Bicycle
+2592,Bicycle
+2593,Passenger car
+2594,Pedestrian
+2595,Bicycle
+2596,Delivery van
+2596,Passenger car
+2597,Delivery van
+2598,Passenger car
+2599,Bicycle
+2601,Passenger car
+2602,Passenger car
+2603,Passenger car
+2604,Passenger car
+2605,Passenger car
+2606,Passenger car
+2607,Passenger car
+2609,Bicycle
+2610,Other
+2611,Other
+2612,Passenger car
+2613,Passenger car
+2614,Passenger car
+2615,Passenger car
+2616,Bicycle
+2617,Bicycle
+2618,Passenger car
+2619,Delivery van
+2620,Passenger car
+2621,Passenger car
+2622,Passenger car
+2623,Passenger car
+2624,Passenger car
+2625,Passenger car
+2626,Passenger car
+2627,Passenger car
+2628,Bicycle
+2629,Passenger car
+2630,Pedestrian
+2631,Pedestrian
+2632,Delivery van
+2633,Bicycle
+2634,Truck
+2634,Passenger car
+2635,Passenger car
+2636,Pedestrian
+2637,Pedestrian
+2639,Other
+2640,Delivery van
+2641,Passenger car
+2642,Passenger car
+2643,Passenger car
+2644,Other
+2645,Other
+2646,Passenger car
+2647,Pedestrian
+2648,Bus
+2649,Passenger car
+2650,Passenger car
+2651,Passenger car
+2652,Passenger car
+2653,Passenger car
+2654,Passenger car
+2655,Passenger car
+2657,Passenger car
+2659,Pedestrian
+2660,Bicycle
+2661,Passenger car
+2663,Bicycle
+2669,Bicycle
+2670,Bicycle
+2671,Passenger car
+2673,Passenger car
+2674,Passenger car
+2675,Passenger car
+2676,Bicycle
+2677,Bicycle
+2678,Passenger car
+2680,Passenger car
+2682,Passenger car
+2683,Pedestrian
+2684,Passenger car
+2685,Bicycle
+2686,Bicycle
+2687,Passenger car
+2688,Bicycle
+2690,Motorcycle
+2691,Passenger car
+2692,Passenger car
+2693,Passenger car
+2694,Passenger car
+2696,Passenger car
+2697,Passenger car
+2698,Passenger car
+2699,Passenger car
+2700,Passenger car
+2701,Passenger car
+2703,Passenger car
+2704,Passenger car
+2705,Passenger car
+2706,Passenger car
+2707,Other
+2709,Passenger car
+2710,Delivery van
+2711,Truck
+2712,Pedestrian
+2713,Bicycle
+2713,Pedestrian
+2714,Pedestrian
+2715,Passenger car
+2716,Passenger car
+2717,Passenger car
+2719,Passenger car
+2720,Passenger car
+2721,Passenger car
+2722,Truck
+2723,Passenger car
+2724,Bicycle
+2725,Passenger car
+2727,Passenger car
+2728,Delivery van
+2729,Bicycle
+2730,Bicycle
+2731,Pedestrian
+2732,Motorcycle
+2733,Passenger car
+2735,Passenger car
+2736,Passenger car
+2737,Passenger car
+2738,Passenger car
+2739,Passenger car
+2740,Other
+2741,Passenger car
+2742,Passenger car
+2743,Passenger car
+2744,Passenger car
+2745,Passenger car
+2746,Pedestrian
+2747,Bicycle
+2748,Passenger car
+2749,Delivery van
+2750,Delivery van
+2751,Passenger car
+2752,Other
+2753,Other
+2754,Bicycle
+2755,Passenger car
+2759,Passenger car
+2760,Passenger car
+2761,Passenger car
+2762,Passenger car
+2763,Passenger car
+2764,Other
+2765,Passenger car
+2766,Passenger car
+2767,Passenger car
+2768,Passenger car
+2769,Delivery van
+2770,Pedestrian
+2771,Passenger car
+2772,Passenger car
+2773,Passenger car
+2774,Bus
+2775,Passenger car
+2776,Passenger car
+2777,Passenger car
+2778,Passenger car
+2779,Delivery van
+2780,Truck
+2780,Passenger car
+2782,Passenger car
+2783,Passenger car
+2796,Other
+2797,Pedestrian
+2798,Passenger car
+2799,Other
+2800,Passenger car
+2801,Passenger car
+2802,Passenger car
+2803,Passenger car
+2804,Passenger car
+2805,Passenger car
+2806,Delivery van
+2807,Bicycle
+2808,Bicycle
+2809,Bicycle
+2810,Bicycle
+2811,Bicycle
+2812,Bicycle
+2813,Bicycle
+2814,Passenger car
+2815,Passenger car
+2816,Passenger car
+2817,Passenger car
+2818,Passenger car
+2820,Passenger car
+2821,Bicycle
+2822,Passenger car
+2823,Bicycle
+2824,Delivery van
+2825,Passenger car
+2826,Bicycle
+2827,Pedestrian
+2828,Pedestrian
+2829,Passenger car
+2830,Passenger car
+2831,Truck
+2832,Truck
+2833,Pedestrian
+2834,Delivery van
+2835,Passenger car
+2836,Passenger car
+2837,Passenger car
+2838,Passenger car
+2839,Passenger car
+2840,Bicycle
+2841,Bicycle
+2843,Bicycle
+2844,Other
+2846,Bicycle
+2848,Other
+2849,Passenger car
+2850,Passenger car
+2851,Passenger car
+2853,Bicycle
+2854,Pedestrian
+2855,Bicycle
+2856,Passenger car
+2857,Bicycle
+2858,Truck
+2859,Passenger car
+2860,Passenger car
+2861,Other
+2862,Other
+2863,Truck
+2864,Bicycle
+2867,Passenger car
+2868,Passenger car
+2869,Passenger car
+2871,Passenger car
+2872,Bicycle
+2873,Bicycle
+2874,Bicycle
+2875,Passenger car
+2876,Passenger car
+2877,Passenger car
+2878,Passenger car
+2880,Bicycle
+2881,Pedestrian
+2882,Passenger car
+2883,Bicycle
+2884,Bicycle
+2886,Passenger car
+2887,Bus
+2888,Other
+2889,Bicycle
+2890,Pedestrian
+2892,Passenger car
+2894,Passenger car
+2895,Passenger car
+2896,Passenger car
+2897,Pedestrian
+2899,Other
+2900,Passenger car
+2902,Passenger car
+2903,Passenger car
+2906,Bicycle
+2907,Passenger car
+2908,Passenger car
+2909,Other
+2910,Pedestrian
+2911,Passenger car
+2913,Bicycle
+2914,Pedestrian
+2915,Bicycle
+2916,Passenger car
+2917,Bicycle
+2918,Delivery van
+2919,Bicycle
+2921,Other
+2922,Passenger car
+2923,Passenger car
+2924,Bicycle
+2925,Bicycle
+2926,Passenger car
+2927,Passenger car
+2928,Passenger car
+2929,Passenger car
+2930,Passenger car
+2931,Delivery van
+2932,Passenger car
+2933,Delivery van
+2934,Truck
+2935,Truck
+2936,Pedestrian
+2937,Bicycle
+2938,Delivery van
+2940,Passenger car
+2941,Passenger car
+2942,Passenger car
+2943,Bicycle
+2944,Other
+2945,Passenger car
+2946,Passenger car
+2947,Passenger car
+2948,Pedestrian
+2949,Bicycle
+2950,Bicycle
+2951,Bicycle
+2952,Bicycle
+2953,Other
+2954,Bicycle
+2955,Bicycle
+2956,Bus
+2956,Passenger car
+2957,Bicycle
+2958,Passenger car
+2959,Bicycle
+2960,Passenger car
+2961,Other
+2962,Passenger car
+2963,Pedestrian
+2964,Bicycle
+2965,Bicycle
+2966,Truck
+2969,Passenger car
+2970,Passenger car
+2971,Truck
+2972,Passenger car
+2973,Pedestrian
+2974,Pedestrian
+2975,Bicycle
+2976,Bicycle
+2979,Passenger car
+2980,Passenger car
+2984,Delivery van
+2986,Bicycle
+2987,Bicycle
+2988,Bicycle
+2989,Truck
+2991,Bicycle
+2992,Passenger car
+2993,Other
+2996,Passenger car
+2997,Taxi
+2998,Pedestrian
+2999,Pedestrian
+3000,Pedestrian
+3001,Passenger car
+3002,Passenger car
+3003,Truck
+3004,Passenger car
+3005,Passenger car
+3006,Passenger car
+3007,Bus
+3008,Truck
+3009,Passenger car
+3010,Bicycle
+3011,Passenger car
+3012,Bicycle
+3013,Passenger car
+3014,Pedestrian
+3015,Passenger car
+3016,Passenger car
+3017,Bicycle
+3019,Passenger car
+3020,Passenger car
+3021,Other
+3022,Truck
+3023,Passenger car
+3024,Bicycle
+3025,Pedestrian
+3026,Passenger car
+3027,Passenger car
+3028,Passenger car
+3029,Taxi
+3030,Other
+3031,Bicycle
+3032,Bicycle
+3033,Delivery van
+3034,Bicycle
+3035,Truck
+3036,Passenger car
+3037,Passenger car
+3038,Passenger car
+3040,Truck
+3041,Passenger car
+3042,Passenger car
+3043,Passenger car
+3044,Passenger car
+3045,Passenger car
+3046,Passenger car
+3047,Passenger car
+3048,Passenger car
+3049,Passenger car
+3050,Passenger car
+3053,Passenger car
+3054,Passenger car
+3056,Other
+3058,Passenger car
+3060,Pedestrian
+3061,Other
+3062,Delivery van
+3063,Passenger car
+3064,Truck
+3065,Passenger car
+3066,Pedestrian
+3067,Bicycle
+3068,Passenger car
+3069,Passenger car
+3070,Bicycle
+3071,Pedestrian
+3072,Truck
+3073,Other
+3075,Delivery van
+3076,Passenger car
+3077,Bicycle
+3078,Passenger car
+3079,Passenger car
+3080,Bicycle
+3081,Passenger car
+3082,Passenger car
+3083,Passenger car
+3084,Bicycle
+3085,Bus
+3086,Other
+3087,Passenger car
+3088,Passenger car
+3089,Passenger car
+3092,Passenger car
+3093,Delivery van
+3094,Passenger car
+3095,Passenger car
+3096,Passenger car
+3097,Passenger car
+3098,Passenger car
+3100,Passenger car
+3101,Motorcycle
+3102,Delivery van
+3103,Bicycle
+3104,Bicycle
+3105,Passenger car
+3106,Delivery van
