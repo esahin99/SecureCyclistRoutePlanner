@@ -4,7 +4,6 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './MapComponent.css';
 
-// Custom icons for Start and End points
 const startIcon = new L.Icon({
   iconUrl: 'https://img.icons8.com/ios-filled/50/FF0000/marker.png',
   iconSize: [32, 32],
@@ -18,21 +17,19 @@ const endIcon = new L.Icon({
 });
 
 const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route }) => {
-  // Component to handle map click events
   const MapEvents = () => {
     useMapEvents({
       click: (e) => {
         if (!startPoint) {
-          setStartPoint(e.latlng); // Set the start point
+          setStartPoint(e.latlng);
         } else if (!endPoint) {
-          setEndPoint(e.latlng); // Set the end point
+          setEndPoint(e.latlng);
         }
       },
     });
     return null;
   };
 
-  // Reset both points and clear the route
   const resetPoints = () => {
     setStartPoint(null);
     setEndPoint(null);
@@ -40,7 +37,7 @@ const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route 
 
   return (
     <MapContainer
-      center={[52.3759, 9.7320]} // Centered on Hannover
+      center={[52.3759, 9.7320]}
       zoom={13}
       style={{ height: '100%', width: '100%' }}
     >
@@ -50,31 +47,25 @@ const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route 
       />
       <MapEvents />
 
-      {/* Start Marker */}
       {startPoint && (
         <Marker position={startPoint} icon={startIcon}>
           <Popup>Start Point</Popup>
         </Marker>
       )}
-
-      {/* End Marker */}
       {endPoint && (
         <Marker position={endPoint} icon={endIcon}>
           <Popup>End Point</Popup>
         </Marker>
       )}
-
-      {/* Render Route if Available */}
-      {route && route.length > 0 && (
+      {route && (
         <Polyline
-          positions={route} // Array of [lat, lng] pairs
+          positions={route}
           color="blue"
           weight={4}
           opacity={0.8}
         />
       )}
 
-      {/* Reset Button */}
       <div className="reset-button" onClick={resetPoints}>
         ✖
       </div>

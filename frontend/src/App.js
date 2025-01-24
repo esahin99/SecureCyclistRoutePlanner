@@ -13,32 +13,71 @@ const App = () => {
       return;
     }
 
-    const origin = `${startPoint.lat},${startPoint.lng}`;
-    const destination = `${endPoint.lat},${endPoint.lng}`;
-
+    const start_point = [startPoint.lng, startPoint.lat]; // [lng, lat]
+    const end_point = [endPoint.lng, endPoint.lat]; // [lng, lat]
+    console.log(start_point)
+    console.log(end_point)
     try {
-      const response = await fetch('http://localhost:5001/calculate_safety', {
+      const response = await fetch('http://localhost:5001/shortest_path', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ origin, destination }),
+        body: JSON.stringify({ start_point, end_point}),
       });
-
+      console.log(response)
       if (!response.ok) {
         const errorText = await response.text();
         console.error('Backend Error:', errorText, 'Status:', response.status);
-        throw new Error('Failed to calculate the route.');
+        throw new Error('Failed to calculate the shortest path.');
       }
 
       const data = await response.json();
       console.log('Route Data:', data);
-      setRoute(data.route_details); // Assuming route_details is an array of [lat, lng] pairs
-      alert(`Route safety score: ${data.route_safety_score.safety_score}`);
+
+      if (data.route && data.route.polyline) {
+        const decodedRoute = decodePolyline(data.route.polyline); // Decode polyline
+        setRoute(decodedRoute); // Pass decoded route to MapComponent
+      } else {
+        console.error('No route found in the backend response.');
+        alert('No route found. Please try again.');
+      }
     } catch (error) {
       console.error('Error:', error);
-      alert('An error occurred while calculating the route.');
+      alert('An error occurred while calculating the shortest path.');
     }
+  };
+  
+  // Function to decode polyline
+  const decodePolyline = (encoded) => {
+    let points = [];
+    let index = 0, lat = 0, lng = 0;
+
+    while (index < encoded.length) {
+      let shift = 0, result = 0;
+      let byte;
+      do {
+        byte = encoded.charCodeAt(index++) - 63;
+        result |= (byte & 0x1f) << shift;
+        shift += 5;
+      } while (byte >= 0x20);
+      const deltaLat = (result & 1) ? ~(result >> 1) : (result >> 1);
+      lat += deltaLat;
+
+      shift = 0;
+      result = 0;
+      do {
+        byte = encoded.charCodeAt(index++) - 63;
+        result |= (byte & 0x1f) << shift;
+        shift += 5;
+      } while (byte >= 0x20);
+      const deltaLng = (result & 1) ? ~(result >> 1) : (result >> 1);
+      lng += deltaLng;
+
+      points.push([lat / 1e5, lng / 1e5]); // Decoded as [lat, lng]
+    }
+
+    return points;
   };
 
   return (
@@ -75,7 +114,7 @@ const App = () => {
             endPoint={endPoint}
             setStartPoint={setStartPoint}
             setEndPoint={setEndPoint}
-            route={route} // Pass the route to MapComponent
+            route={route} // Pass decoded route to MapComponent
           />
         </div>
       </div>

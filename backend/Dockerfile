@@ -13,8 +13,10 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Install additional tools (if necessary)
-RUN apt-get update && apt-get install -y curl && apt-get clean
-
+RUN apt-get update && apt-get install -y \
+    curl \
+    postgresql-15-pgrouting \
+    && apt-get clean
 # Copy the application code
 COPY . .
 
