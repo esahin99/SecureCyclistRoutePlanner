@@ -80,3 +80,32 @@ def get_party_contribution(origin, destination):
             cur.close()
         if conn:
             conn.close()
+
+
+def get_simra_incidents():
+    """
+    Calculate weighted contributions of involved parties for incidents along the route.
+    """
+    conn = get_db_connection()
+    if not conn:
+        raise Exception("Database connection failed")
+
+    try:
+        cur = conn.cursor(cursor_factory=RealDictCursor)
+
+        query = """
+        SELECT id, geom, "timestamp", bike_type_id, incident_type_id, scary, description
+        FROM public.simra_incidents;
+        """
+
+        cur.execute(query)
+        return cur.fetchall()
+
+    except Exception as e:
+        print(f"Error fetching simra incidents: {e}")
+        return []
+    finally:
+        if cur:
+            cur.close()
+        if conn:
+            conn.close()

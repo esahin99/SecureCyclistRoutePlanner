@@ -7,6 +7,28 @@ const App = () => {
   const [endPoint, setEndPoint] = useState(null);
   const [route, setRoute] = useState(null);
 
+  const calculate2 = async () => {
+    try {
+      const response2 = await fetch('http://localhost:5001/simra_incidents', {
+        method: 'GET',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+      });
+  
+      if (!response2.ok) {
+        const errorText = await response2.text();
+        console.error('Backend Error:', errorText, 'Status:', response2.status);
+        throw new Error('Failed to fetch simra_incidents data.');
+      }
+  
+      const data = await response2.json(); // Yanıtı JSON olarak ayrıştırıyoruz
+      console.log('Simra Incidents Data:', data); // Ayrıştırılmış veriyi konsola yazdırıyoruz
+    } catch (error) {
+      console.error('Error fetching simra_incidents:', error);
+    }
+  };
+  
   const calculateRoute = async () => {
     if (!startPoint || !endPoint) {
       alert('Please select both start and end points.');
@@ -47,6 +69,7 @@ const App = () => {
       alert('An error occurred while calculating the shortest path.');
     }
   };
+  
   
   // Function to decode polyline
   const decodePolyline = (encoded) => {
@@ -104,7 +127,10 @@ const App = () => {
             </div>
           </div>
           <button className="calculate-route-button" onClick={calculateRoute}>
-            Calculate the Safest Route
+            Calculate the fastes Route
+          </button>
+          <button className="calculate-route-button" onClick={calculate2}>
+            incidents
           </button>
         </div>
 
