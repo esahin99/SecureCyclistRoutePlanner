@@ -27,5 +27,15 @@ module.exports = {
     ],
     devServer: {
         static: './dist',
-    },
+        port: 8080, // Match the internal port in the container
+        hot: true,
+        liveReload: true,
+        client: {
+          webSocketURL: {
+            hostname: 'localhost',
+            port: 3000, // Host port for WebSocket connections
+            pathname: '/ws',
+          },
+        },
+      },      
 };

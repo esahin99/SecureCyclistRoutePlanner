@@ -5,9 +5,9 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     ports:
-      - "5001:5000"
+      - "5001:5001"
     environment:
-      - FLASK_APP=app.main:create_app
+      - FLASK_APP=app:create_app
       - FLASK_ENV=development
       - DATABASE_URL=postgresql://postgres:postgres@db:5432/cyclist_routes
       - GOOGLE_MAPS_API_KEY=${GOOGLE_MAPS_API_KEY}
@@ -16,6 +16,7 @@ services:
       - .env
     depends_on:
       - db
+    command: flask run --host=0.0.0.0 --port=5001
 
   frontend:
     build:

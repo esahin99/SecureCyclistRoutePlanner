@@ -1,10 +1,10 @@
-import React, { useState } from 'react';
-import { MapContainer, TileLayer, Marker, Popup, useMapEvents } from 'react-leaflet';
+import React from 'react';
+import { MapContainer, TileLayer, Marker, Popup, Polyline, useMapEvents } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import './MapComponent.css'; // Custom CSS for the reset button
+import './MapComponent.css';
 
-// Custom icons
+// Custom icons for Start and End points
 const startIcon = new L.Icon({
   iconUrl: 'https://img.icons8.com/ios-filled/50/FF0000/marker.png',
   iconSize: [32, 32],
@@ -17,27 +17,22 @@ const endIcon = new L.Icon({
   iconAnchor: [16, 32],
 });
 
-const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint }) => {
-  const [popupPosition, setPopupPosition] = useState(null);
-
+const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route }) => {
+  // Component to handle map click events
   const MapEvents = () => {
     useMapEvents({
       click: (e) => {
-        setPopupPosition(e.latlng); // Show popup at clicked position
+        if (!startPoint) {
+          setStartPoint(e.latlng); // Set the start point
+        } else if (!endPoint) {
+          setEndPoint(e.latlng); // Set the end point
+        }
       },
     });
     return null;
   };
 
-  const handleSetPoint = (type) => {
-    if (type === 'start') {
-      setStartPoint(popupPosition);
-    } else if (type === 'end') {
-      setEndPoint(popupPosition);
-    }
-    setPopupPosition(null);
-  };
-
+  // Reset both points and clear the route
   const resetPoints = () => {
     setStartPoint(null);
     setEndPoint(null);
@@ -55,29 +50,31 @@ const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint }) => {
       />
       <MapEvents />
 
-      {/* Render Start and End Markers */}
+      {/* Start Marker */}
       {startPoint && (
         <Marker position={startPoint} icon={startIcon}>
           <Popup>Start Point</Popup>
         </Marker>
       )}
+
+      {/* End Marker */}
       {endPoint && (
         <Marker position={endPoint} icon={endIcon}>
           <Popup>End Point</Popup>
         </Marker>
       )}
 
-      {/* Popup for Start/End Selection */}
-      {popupPosition && (
-        <Popup position={popupPosition}>
-          <div>
-            <button onClick={() => handleSetPoint('start')}>Start Here</button>
-            <button onClick={() => handleSetPoint('end')}>End Here</button>
-          </div>
-        </Popup>
+      {/* Render Route if Available */}
+      {route && route.length > 0 && (
+        <Polyline
+          positions={route} // Array of [lat, lng] pairs
+          color="blue"
+          weight={4}
+          opacity={0.8}
+        />
       )}
 
-      {/* Reset Points Button (X) */}
+      {/* Reset Button */}
       <div className="reset-button" onClick={resetPoints}>
         ✖
       </div>

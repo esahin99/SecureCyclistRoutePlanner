@@ -5,36 +5,51 @@ import './App.css';
 const App = () => {
   const [startPoint, setStartPoint] = useState(null);
   const [endPoint, setEndPoint] = useState(null);
+  const [route, setRoute] = useState(null);
 
-  const calculateRoute = () => {
+  const calculateRoute = async () => {
     if (!startPoint || !endPoint) {
       alert('Please select both start and end points.');
       return;
     }
-    alert('Calculating the safest route...');
-    // Add your route calculation logic here
-  };
 
-  const findAlternativeRoutes = () => {
-    if (!startPoint || !endPoint) {
-      alert('Please select both start and end points.');
-      return;
+    const origin = `${startPoint.lat},${startPoint.lng}`;
+    const destination = `${endPoint.lat},${endPoint.lng}`;
+
+    try {
+      const response = await fetch('http://localhost:5001/calculate_safety', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ origin, destination }),
+      });
+
+      if (!response.ok) {
+        const errorText = await response.text();
+        console.error('Backend Error:', errorText, 'Status:', response.status);
+        throw new Error('Failed to calculate the route.');
+      }
+
+      const data = await response.json();
+      console.log('Route Data:', data);
+      setRoute(data.route_details); // Assuming route_details is an array of [lat, lng] pairs
+      alert(`Route safety score: ${data.route_safety_score.safety_score}`);
+    } catch (error) {
+      console.error('Error:', error);
+      alert('An error occurred while calculating the route.');
     }
-    alert('Finding alternative routes...');
-    // Add your alternative route logic here
   };
 
   return (
     <>
-      {/* Header Section */}
       <header className="app-header">
         <h1>Secure Cyclist Route Planner</h1>
       </header>
 
       <div className="app-container">
-        {/* Filters Panel */}
         <div className="filter-container">
-          <h2>Search and directions</h2>
+          <h2>Search and Directions</h2>
           <div>
             <label>From:</label>
             <div className="location-display">
@@ -49,33 +64,18 @@ const App = () => {
                 : 'Not selected'}
             </div>
           </div>
-
-          {/* Always visible Calculate button */}
-          <button
-            className="calculate-route-button"
-            onClick={calculateRoute}
-          >
+          <button className="calculate-route-button" onClick={calculateRoute}>
             Calculate the Safest Route
           </button>
-
-          {/* Conditionally visible Find Alternative Routes button */}
-          {startPoint && endPoint && (
-            <button
-              className="alternative-route-button"
-              onClick={findAlternativeRoutes}
-            >
-              Find Alternative Routes
-            </button>
-          )}
         </div>
 
-        {/* Map Component */}
         <div className="map-container">
           <MapComponent
             startPoint={startPoint}
             endPoint={endPoint}
             setStartPoint={setStartPoint}
             setEndPoint={setEndPoint}
+            route={route} // Pass the route to MapComponent
           />
         </div>
       </div>
