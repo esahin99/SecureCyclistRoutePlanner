@@ -19,6 +19,10 @@ module.exports = {
                 test: /\.css$/,
                 use: ['style-loader', 'css-loader'],
             },
+            {
+                test: /\.(png|jpg|gif|svg)$/i, // PNG, JPG, GIF ve SVG dosyaları için loader
+                type: 'asset/resource', // Webpack 5 için önerilen yöntem
+            }
         ],
     },
     resolve: {

@@ -94,8 +94,8 @@ def get_simra_incidents():
         cur = conn.cursor(cursor_factory=RealDictCursor)
 
         query = """
-        SELECT id, geom, "timestamp", bike_type_id, incident_type_id, scary, description
-        FROM public.simra_incidents;
+        SELECT id, geom, "timestamp", bike_type_id, incident_type, scary, description, i.incident_type_id
+        FROM public.simra_incidents as i, public.incident_types as t where i.incident_type_id = t.incident_type_id 
         """
 
         cur.execute(query)

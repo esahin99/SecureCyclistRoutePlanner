@@ -8,11 +8,18 @@ const App = () => {
   const [endPoint, setEndPoint] = useState(null);
   const [route, setRoute] = useState(null);
   const [incidents, setIncidents] = useState([]); // Store incident data
+  const [showIncidents, setShowIncidents] = useState(false); // Control showing/hiding incidents
   const [showSteps, setShowSteps] = useState(false);
 
   // Fetch incidents from API
-  const calculate2 = async () => {
+  const loadIncidents = async () => {
     try {
+      if (showIncidents) {
+        setIncidents([]); // Remove incidents from the map
+        setShowIncidents(false);
+        return;
+      }
+
       const response2 = await fetch('http://localhost:5001/simra_incidents', {
         method: 'GET',
         headers: {
@@ -46,6 +53,7 @@ const App = () => {
       }).filter(incident => incident !== null); // Remove null values
 
       setIncidents(formattedIncidents);
+      setShowIncidents(true);
     } catch (error) {
       console.error('Error fetching incidents:', error);
     }
@@ -163,8 +171,8 @@ const App = () => {
         <button className="calculate-route-button" onClick={calculateRoute}>
           Calculate the fastest Route
         </button>
-        <button className="calculate-route-button" onClick={calculate2}>
-          Load Incidents
+        <button className="calculate-route-button" onClick={loadIncidents}>
+          {showIncidents ? "Hide Incidents" : "Load Incidents"}
         </button>
 
         {/* Route Steps Bölümünü Buraya Aldık */}

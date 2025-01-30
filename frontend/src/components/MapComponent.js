@@ -1,7 +1,10 @@
 import React from 'react';
 import { MapContainer, TileLayer, Marker, Popup, Polyline, useMapEvents } from 'react-leaflet';
+import MarkerClusterGroup from 'react-leaflet-cluster';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import 'leaflet.markercluster/dist/MarkerCluster.css';
+import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
 import './MapComponent.css';
 
 const startIcon = new L.Icon({
@@ -16,12 +19,29 @@ const endIcon = new L.Icon({
   iconAnchor: [16, 32],
 });
 
-// Define different incident icons based on type
-const incidentIcons = {
-  1: new L.Icon({ iconUrl: 'https://img.icons8.com/ios-filled/50/FFA500/marker.png', iconSize: [24, 24], iconAnchor: [12, 24] }),
-  2: new L.Icon({ iconUrl: 'https://img.icons8.com/ios-filled/50/FFFF00/marker.png', iconSize: [24, 24], iconAnchor: [12, 24] }),
-  3: new L.Icon({ iconUrl: 'https://img.icons8.com/ios-filled/50/FF0000/marker.png', iconSize: [24, 24], iconAnchor: [12, 24] }),
-  default: new L.Icon({ iconUrl: 'https://img.icons8.com/ios-filled/50/808080/marker.png', iconSize: [24, 24], iconAnchor: [12, 24] }),
+// Kazaların (incidents) renkleri belirlenir
+const getIncidentColor = (incident) => {
+  const { incident_type_id, scary } = incident;
+
+  if (scary) {
+    if ([1, 3, 4, 5, 6, 7].includes(incident_type_id)) return "FF0000"; // Kırmızı 🟥
+    if ([2, 8].includes(incident_type_id)) return "FFA500"; // Turuncu 🟧
+  } else {
+    if ([1, 3, 4, 5, 6].includes(incident_type_id)) return "FFA500"; // Turuncu 🟧
+    if ([7].includes(incident_type_id)) return "FFFF00"; // Sarı 🟨
+    if ([2, 8].includes(incident_type_id)) return "FFA500"; // Turuncu 🟧
+  }
+
+  return "808080"; // Varsayılan: Gri
+};
+
+// Warning işareti için tek tip ikon ama renk değişecek
+const getIncidentIcon = (color) => {
+  return new L.Icon({
+    iconUrl: `https://img.icons8.com/ios-filled/50/${color}/warning-shield.png`,
+    iconSize: [30, 30], // Biraz daha büyük ikon
+    iconAnchor: [15, 30],
+  });
 };
 
 const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route, setRoute, incidents }) => {
@@ -63,21 +83,27 @@ const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route,
         </Marker>
       )}
       
-      {/* Incident markers */}
-      {incidents.map((incident) => (
-        <Marker
-          key={incident.id}
-          position={[incident.lat, incident.lng]}
-          icon={incidentIcons[incident.incident_type_id] || incidentIcons.default}
-        >
-          <Popup>
-            <strong>Incident ID:</strong> {incident.id} <br />
-            <strong>Type:</strong> {incident.incident_type_id} <br />
-            <strong>Scary?</strong> {incident.scary ? "Yes" : "No"} <br />
-            <strong>Time:</strong> {new Date(incident.timestamp).toLocaleString()}
-          </Popup>
-        </Marker>
-      ))}
+      {/* Clustered Incidents */}
+      <MarkerClusterGroup>
+        {incidents.map((incident) => {
+          const color = getIncidentColor(incident);
+          const icon = getIncidentIcon(color);
+
+          return (
+            <Marker
+              key={incident.id}
+              position={[incident.lat, incident.lng]}
+              icon={icon}
+            >
+              <Popup>
+                <strong>Type:</strong> {incident.incident_type_id} <br />
+                <strong>Scary:</strong> {incident.scary ? "Yes" : "No"} <br />
+                <strong>Time:</strong> {new Date(incident.timestamp).toLocaleString()}
+              </Popup>
+            </Marker>
+          );
+        })}
+      </MarkerClusterGroup>
 
       {/* Rotayı gösteren mavi çizgi */}
       {route && route.length > 0 && (
