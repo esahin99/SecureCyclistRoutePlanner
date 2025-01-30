@@ -1,5 +1,6 @@
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+const webpack = require('webpack');
 
 module.exports = {
     entry: './src/index.js',
@@ -20,9 +21,20 @@ module.exports = {
             },
         ],
     },
+    resolve: {
+        fallback: {
+            "util": require.resolve("util/"), // Eksik "util" modülü için polyfill
+            "process": require.resolve("process/browser"), // Webpack için "process" değişkenini sağlar
+            "buffer": require.resolve("buffer/"), // Eksik "Buffer" nesnesi için polyfill
+        },
+    },
     plugins: [
         new HtmlWebpackPlugin({
             template: './public/index.html',
+        }),
+        new webpack.ProvidePlugin({
+            process: 'process/browser', // Tarayıcıda "process" kullanılmasını sağlar
+            Buffer: ['buffer', 'Buffer'], // Eksik Buffer nesnesini tarayıcıya ekler
         }),
     ],
     devServer: {
@@ -37,5 +49,5 @@ module.exports = {
             pathname: '/ws',
           },
         },
-      },      
+      },     
 };
