@@ -96,7 +96,7 @@ const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route,
               icon={icon}
             >
               <Popup>
-                <strong>Type:</strong> {incident.incident_type_id} <br />
+                <strong>Type:</strong> {incident.incident_type} <br />
                 <strong>Scary:</strong> {incident.scary ? "Yes" : "No"} <br />
                 <strong>Time:</strong> {new Date(incident.timestamp).toLocaleString()}
               </Popup>
