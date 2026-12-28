@@ -1,5 +1,5 @@
 # Use an official Node.js base image
-FROM node:16
+FROM node:22
 
 # Set the working directory
 WORKDIR /app
@@ -15,7 +15,6 @@ RUN npm install --legacy-peer-deps
 COPY . .
 
 # Ensure webpack is installed globally
-RUN npm install -g webpack webpack-cli
 
 # Expose the port your app runs on
 EXPOSE 3000

@@ -1,4 +1,3 @@
-version: '3.9'
 services:
   backend:
     build:
@@ -30,6 +29,7 @@ services:
       - backend
     volumes:
       - ./frontend:/app
+      - /app/node_modules
     working_dir: /app
     command: npm start # or webpack serve
 
