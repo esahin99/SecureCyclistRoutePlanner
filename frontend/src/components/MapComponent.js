@@ -68,7 +68,7 @@ const MapComponent = ({ startPoint, endPoint, setStartPoint, setEndPoint, route,
     <MapContainer center={[52.3759, 9.7320]} zoom={13} style={{ height: '100%', width: '100%' }}>
       <TileLayer
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-        attribution="&copy; OpenStreetMap contributors"
+        attribution="&copy; openrouteservice.org by HeiGIT | Map data &copy; OpenStreetMap contributors"
       />
       <MapEvents />
 
