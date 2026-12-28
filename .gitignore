@@ -4,3 +4,5 @@ db_backup.sql
 
 .env
 backend/env
+
+.DS_Store
